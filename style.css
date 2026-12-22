@@ -1,0 +1,91 @@
+:root {
+  --cor-azul-cobalto: #0048D6;
+  --cor-amarelo-eletrico: #FCFC04;
+  --cor-tinta-preta: #101010;
+  --cor-papel: #F5F0DF;
+
+  --fonte-titulo: 'Archivo Black', sans-serif;
+  --fonte-codigo: 'Space Mono', monospace;
+
+  --borda-padrao: 3px solid var(--cor-tinta-preta);
+  --sombra-dura: 5px 5px 0px var(--cor-tinta-preta);
+  --sombra-dura-pequena: 3px 3px 0px var(--cor-tinta-preta);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cor-papel);
+  color: var(--cor-tinta-preta);
+  font-family: var(--fonte-codigo);
+  overflow-x: hidden;
+  background-image: radial-gradient(rgba(16, 16, 16, 0.08) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background-color: var(--cor-papel);
+  border-bottom: var(--borda-padrao);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.etiqueta-titulo {
+  display: inline-block;
+  font-family: var(--fonte-codigo);
+  font-weight: 700;
+  font-style: italic;
+  font-size: 1rem;
+  background-color: var(--cor-papel);
+  border: var(--borda-padrao);
+  padding: 0.4rem 0.9rem;
+  box-shadow: var(--sombra-dura-pequena);
+  transform: rotate(-1deg);
+}
+
+.cabecalho_navegacao {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.navegacao_link {
+  text-decoration: none;
+  color: var(--cor-tinta-preta);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.25rem 0.4rem;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.navegacao_link:hover {
+  background-color: var(--cor-amarelo-eletrico);
+  box-shadow: var(--sombra-dura-pequena);
+  transform: translate(-2px, -2px);
+}
+
+.selo-funcao {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background-color: var(--cor-amarelo-eletrico);
+  border: var(--borda-padrao);
+  padding: 0.3rem 0.7rem;
+  box-shadow: var(--sombra-dura-pequena);
+  transform: rotate(1.5deg);
+}
