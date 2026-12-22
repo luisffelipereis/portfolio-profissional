@@ -1,35 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Luis Felipe — Front-End Dev</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luis Felipe — Front-End Dev</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="css/estilo.css">
-</head>
-<body>
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="cabecalho_marca">
+        <span class="etiqueta-titulo">CODED CHAOS // LUIS FELIPE</span>
+      </div>
 
-  <header class="cabecalho">
-    <div class="cabecalho_marca">
-      <span class="etiqueta-titulo">CODED CHAOS // LUIS FELIPE</span>
-    </div>
+      <nav class="cabecalho_navegacao" aria-label="Menu principal">
+        <a href="#sobre" class="navegacao_link">[SOBRE MIM]</a>
+        <a href="#projetos" class="navegacao_link">[PROJETOS]</a>
+        <a href="#lab" class="navegacao_link">[LAB]</a>
+        <a href="#contato" class="navegacao_link">[CONTATO]</a>
+      </nav>
 
-    <nav class="cabecalho_navegacao" aria-label="Menu principal">
-      <a href="#sobre" class="navegacao_link">[SOBRE MIM]</a>
-      <a href="#projetos" class="navegacao_link">[PROJETOS]</a>
-      <a href="#lab" class="navegacao_link">[LAB]</a>
-      <a href="#contato" class="navegacao_link">[CONTATO]</a>
-    </nav>
+      <div class="cabecalho_selo">
+        <span class="selo-funcao">FRONT-END DEV</span>
+      </div>
+    </header>
 
-    <div class="cabecalho_selo">
-      <span class="selo-funcao">FRONT-END DEV</span>
-    </div>
-  </header>
+    <main>
+      <section class="secao_hero">
+        <div class="hero_conteudo">
+          <span class="rabisco_codigo">&lt;div id="chaos"&gt;</span>
 
-  <script src="js/script.js"></script>
-</body>
+          <h1 class="hero_titulo">LUIS<br />FELIPE</h1>
+
+          <p class="hero_subtitulo">
+            CODED CHAOS: DESENVOLVEDOR FRONT-END.<br />
+            TRANSFORMANDO IDEIAS EM CÓDIGO.
+          </p>
+
+          <div class="hero_acoes">
+            <a href="#projetos" class="botao_principal">VER PROJETOS</a>
+            <a href="#sobre" class="botao_secundario">SOBRE MIM</a>
+          </div>
+
+          <span class="rabisco_git">git push origin master</span>
+        </div>
+
+        <div class="hero_visual">
+          <span class="rabisco_script rabisco_topo">&lt;script&gt;</span>
+
+          <div class="balao_fala">EU TRANSFORMO<br />IDEIAS EM CÓDIGO</div>
+
+          <div class="moldura_retrato">
+            <img src="assets/img/retrato.png" alt="Retrato ilustrado de Luis Felipe" class="retrato_imagem"/>
+          </div>
+
+          <span class="rabisco_script rabisco_base"
+            >const dev = () =&gt; {</span
+          >
+        </div>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
 </html>
