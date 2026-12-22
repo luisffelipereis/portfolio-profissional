@@ -255,3 +255,121 @@ body {
   transform: rotate(-4deg);
 }
 
+.secao_sobre {
+  background-color: var(--cor-papel);
+  border-bottom: var(--borda-padrao);
+  padding: 4rem 2rem;
+}
+
+.sobre_cabecalho {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.carimbo_caderno {
+  background-color: var(--cor-tinta-preta);
+  color: var(--cor-amarelo-eletrico);
+  font-family: var(--fonte-codigo);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 0.7rem;
+  transform: rotate(-2deg);
+}
+
+.sobre_titulo {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  color: var(--cor-azul-cobalto);
+  text-shadow: 3px 3px 0px var(--cor-tinta-preta);
+}
+
+.sobre_grade {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.ficha_zine {
+  background-color: var(--cor-papel);
+  border: var(--borda-padrao);
+  box-shadow: var(--sombra-dura);
+  padding: 1.75rem;
+  position: relative;
+}
+
+.ficha_principal {
+  transform: rotate(-0.6deg);
+}
+
+.ficha_anotacao {
+  background-color: var(--cor-amarelo-eletrico);
+  transform: rotate(1.2deg);
+}
+
+.ficha_tag {
+  display: inline-block;
+  background-color: var(--cor-azul-cobalto);
+  color: var(--cor-papel);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border: 2px solid var(--cor-tinta-preta);
+  margin-bottom: 1rem;
+}
+
+.ficha_texto {
+  font-size: 1rem;
+  line-height: 1.65;
+  margin-bottom: 1rem;
+}
+
+.ficha_texto:last-child {
+  margin-bottom: 0;
+}
+
+.lista_tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.tag_item {
+  background-color: var(--cor-papel);
+  border: 2px solid var(--cor-tinta-preta);
+  box-shadow: var(--sombra-dura-pequena);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.3rem 0.6rem;
+}
+
+.anotacao_mao {
+  font-size: 0.85rem;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.45;
+  border-top: 2px dashed var(--cor-tinta-preta);
+  padding-top: 0.85rem;
+}
+
+.radar_bloco {
+  border-top: var(--borda-padrao);
+  padding-top: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.ficha_tag_radar {
+  background-color: var(--cor-tinta-preta);
+  color: var(--cor-amarelo-eletrico);
+  margin-bottom: 0.7rem;
+}
+
+.tag_radar {
+  background-color: var(--cor-papel);
+  border-style: dashed;
+}
